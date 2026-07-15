@@ -1,0 +1,24 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#007bff;
+color:white;
+text-align:center;
+padding:50px;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+h2{
+color:#007bff;
+}

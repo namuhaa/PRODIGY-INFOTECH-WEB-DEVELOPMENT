@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:linear-gradient(135deg,#007bff,#00c6ff);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    margin:20px 0;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    color:#007bff;
+    margin-bottom:15px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+footer{
+    text-align:center;
+    background:#222;
+    color:white;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Nageswari Mandla</h1>
+    <p>Web Development Intern</p>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a student passionate about Web Development and Programming.
+            I enjoy creating websites and learning new technologies.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>C Programming</li>
+            <li>Python</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li>Responsive Landing Page</li>
+            <li>Stopwatch Web App</li>
+            <li>Tic Tac Toe Game</li>
+            <li>Weather App</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Education</h2>
+        <p>B.Tech Student</p>
+    </section>
+
+    <section class="card">
+        <h2>Contact</h2>
+        <p>Email: vu.241fa04855@gmail.com</p>
+        <p>Phone: 9391279158</p>
+
+        <button onclick="showMessage()">
+            Contact Me
+        </button>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 Nageswari Mandla | Portfolio Website
+</footer>
+
+<script>
+window.onload = function(){
+    console.log("Portfolio Website Loaded Successfully");
+}
+
+function showMessage(){
+    alert("Thank you for visiting my portfolio!");
+}
+</script>
+
+</body>
+</html>
